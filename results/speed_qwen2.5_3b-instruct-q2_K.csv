@@ -1,0 +1,4 @@
+model,repeat,gen_tokens,gen_tokens_per_s,prompt_tokens_per_s,load_s,file_size_gb,ram_gb
+qwen2.5:3b-instruct-q2_K,0,128,11.8,37.81,0.01,1.27,1.51
+qwen2.5:3b-instruct-q2_K,1,128,12.46,582.37,0.02,1.27,1.51
+qwen2.5:3b-instruct-q2_K,2,128,12.39,655.35,0.02,1.27,1.51
